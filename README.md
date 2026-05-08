@@ -22,7 +22,3 @@
 
 ## ❓ Preguntas y Dudas
 
-- ¿Cómo conectar un archivo JavaScript externo con HTML?
-- ¿Cómo reutilizar un solo archivo JS para varios ejercicios?
-- ¿Cómo usar funciones en botones con onclick?
-- ¿Cómo organizar carpetas de HTML, CSS y JS?
