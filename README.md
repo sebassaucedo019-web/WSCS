@@ -5,8 +5,8 @@
 
 | Campo | Información |
 |-------|-------------|
-| Nombre completo | Will Correa Saucedo |
-| Número de control | __________________ |
+| Nombre completo | William Sebastian Correa Saucedo |
+| Número de control | 24308051220615 |
 | Grupo | 4|
 | Grado |G|
 | Escuela | CBTis 122 |
