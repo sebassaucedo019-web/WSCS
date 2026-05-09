@@ -14,11 +14,14 @@
 
 ## 📘 Información del Ejercicio
 
-- Título del ejercicio:  
-  Ejercicios Secuenciales en HTML, CSS y JavaScript
+- Título del ejercicio:
+- Problemas secuenciales
+
 
 - Descripción:  
-  Desarrollo de páginas web utilizando HTML, CSS y JavaScript para resolver problemas secuenciales. Cada ejercicio permite ingresar datos mediante formularios y mostrar resultados automáticamente usando funciones en JavaScript. Se trabajó con operaciones matemáticas, cálculos básicos, promedios, conversiones y problemas de lógica.
+desarrollo de paginas web utilizando HTML para el desarrollo de paginas con calculos como los KW,los metros cuadrados y todo se hace en dos archivos JS y HTML
 
 ## ❓ Preguntas y Dudas
+Como se puede tener un mejor orden en las carpetas?
+
 
